@@ -1,0 +1,27 @@
+name,age,department,salary,hire_date,is_manager
+Alice Johnson,34,Engineering,95000,2016-04-12,false
+Bob Smith,45,Sales,87000,2012-11-08,true
+Carol Lee,29,HR,61000,2019-02-18,false
+David Kim,41,Engineering,99000,2014-06-23,true
+Ella Perez,37,Marketing,72000,2015-08-03,false
+Frank Wu,33,Engineering,88000,2017-12-14,false
+Grace Brown,50,Sales,93000,2010-09-01,true
+Hannah Davis,28,HR,58000,2020-05-21,false
+Ian Thompson,31,Engineering,91000,2018-07-19,false
+Julia Zhang,36,Marketing,74000,2015-11-30,false
+Kevin Patel,39,Sales,85000,2013-03-25,true
+Lena Torres,27,Engineering,80000,2021-06-10,false
+Mike Nguyen,42,Finance,97000,2011-01-17,true
+Nina Kapoor,35,Finance,92000,2016-10-26,false
+Omar Haddad,44,HR,69000,2013-07-05,true
+Priya Sen,30,Marketing,71000,2022-02-09,false
+Quincy Allen,46,Engineering,102000,2009-12-12,true
+Rita Gomez,32,Sales,83000,2018-04-16,false
+Samir Bhatt,38,Finance,94000,2014-01-29,false
+Tina Huang,26,Engineering,79000,2023-01-04,false
+Umar Jones,47,Sales,91000,2010-05-11,true
+Vera Russo,40,Finance,88000,2012-06-18,false
+Will Harper,33,Marketing,76000,2019-10-30,false
+Xinyi Liu,29,HR,62000,2020-12-22,false
+Yousef Rahim,43,Finance,99000,2011-09-08,true
+Zara Mahmood,31,Engineering,85000,2017-03-14,false
